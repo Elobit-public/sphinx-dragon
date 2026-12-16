@@ -22,7 +22,7 @@ ARG PYTHON_VERSION=3.14
 
 # Install dependencies for Sphinx and other tools
 RUN apt-get update && apt-get install -y \
-    python${PYTHON_VERSION} \    
+    python${PYTHON_VERSION} \
     python${PYTHON_VERSION}-venv \
     python3-pip \
     git 
