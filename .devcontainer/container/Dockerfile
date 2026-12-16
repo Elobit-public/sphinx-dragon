@@ -24,7 +24,7 @@ ARG PYTHON_VERSION=3.14
 RUN apt-get update && apt-get install -y \
     python${PYTHON_VERSION} \    
     python${PYTHON_VERSION}-venv \
-    python${PYTHON_VERSION}-pip \
+    python3-pip \
     git 
 
 #Create a virtual environment for Python 
