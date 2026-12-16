@@ -25,7 +25,7 @@ RUN apt-get update && apt-get install -y \
     python${PYTHON_VERSION} \    
     python${PYTHON_VERSION}-venv \
     python${PYTHON_VERSION}-pip \
-    git \
+    git 
 
 #Create a virtual environment for Python 
 RUN python3 -m venv /opt/venv
