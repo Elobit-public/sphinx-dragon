@@ -38,14 +38,14 @@ jobs:
             exit 1
           fi
           echo "Devcontainer image tag: $TAG "
-          echo "tag=$TAG" >> GITHUB_OUTPUT
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
 
       # Build Docker Image
       - name: Build Docker image
         run: |
           docker build \
                -f .devcontainer/container/Dockerfile \
-               -t sphinx_dragon:${{ steps.version.outputs.tag }} \
+               -t ghcr.io/elobit-public/sphinx_dragon:${{ steps.version.outputs.tag }} \
                -t ghcr.io/elobit-public/sphinx_dragon:latest \
                 .
 
