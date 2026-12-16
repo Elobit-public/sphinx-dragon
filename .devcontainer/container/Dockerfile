@@ -27,8 +27,10 @@ RUN apt-get update && apt-get install -y \
     python${PYTHON_VERSION}-pip \
     git \
 
-
-
 #Create a virtual environment for Python 
 RUN python3 -m venv /opt/venv
 ENV PATH="/opt/venv/bin:$PATH"
+
+COPY .devcontainer/container/requirements.txt /tmp/requirements.txt
+RUN pip3 install --no-cache-dir -r /tmp/requirements.txt
+

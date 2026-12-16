@@ -1,4 +1,4 @@
-#Build and Push Image to  Regestry
+# Build and Push Image to  Regestry
 name: Build and Push Image to Registry
 
 # Manual trigger
@@ -9,11 +9,17 @@ on:
       - 'feat/devcontainer'
 
 
-      
+
 jobs: 
   build:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Test
-        run: echo "Pipeline test"
+      # Checkout Repo
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Build Docker Image
+      - name: Build Docker image
+        run: docker build -t sphinx-dragon:test .devcontainer/container
+

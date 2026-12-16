@@ -1,0 +1,6 @@
+#Dev Tools 
+west==1.5.0             # Repo managment tool
+ruff==0.17.7            # Py linter
+sphinx==8.2.3
+furo==2025.09.25        # Sphinx theme
+sphinx-needs==8.3.0     # Requierment extension
