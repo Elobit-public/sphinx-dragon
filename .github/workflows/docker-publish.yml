@@ -1,0 +1,14 @@
+#Build and Push Image to  Regestry
+name: Build and Push Image to Registry
+
+# Manual trigger
+on:
+  workflow_dispatched:
+
+jobs: 
+  build:
+    runs-on: ubuntu-latest
+
+  steps:
+    - name: Test
+      run: echo "Pipeline test"
