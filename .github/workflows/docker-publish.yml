@@ -9,6 +9,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
 
-  steps:
-    - name: Test
-      run: echo "Pipeline test"
+    steps:
+      - name: Test
+        run: echo "Pipeline test"
