@@ -4,7 +4,12 @@ name: Build and Push Image to Registry
 # Manual trigger
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - 'feat/devcontainer'
 
+
+      
 jobs: 
   build:
     runs-on: ubuntu-latest
