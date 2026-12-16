@@ -42,7 +42,8 @@ jobs:
 
       # Build Docker Image
       - name: Build Docker image
-        run: docker build \
+        run: |
+          docker build \
                -f .devcontainer/container/Dockerfile \
                -t sphinx_dragon:${{ steps.version.outputs.tag }} \
                -t ghcr.io/elobit-public/sphinx_dragon:latest \
