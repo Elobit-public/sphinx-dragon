@@ -1,0 +1,23 @@
+{
+    "name": "Sphinx_dragon",
+    "build":{
+        "dockerfile": "Dockerfile"
+    },
+    //Mount parent dir as /sph_dragon in the container
+    "workspaceMount": "source=${localWorkspaceFolder}/..,target=/sph_dragon,type=bind",
+    //Set Workspace Folder to /sph_dragon
+    "workspaceFolder": "/sph_dragon",
+    //Crate symlink to settings.json after container creation
+    
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "mhutchie.git-graph@1.30.0",
+                "charliermarsh.ruff@2026.98.0",
+                "trond-snekvik.simple-rst@1.5.4",
+                "lextudio.restructuredtext@190.4.16",
+                "tomoki1207.pdf@1.2.2"
+            ]
+        }
+    }
+}

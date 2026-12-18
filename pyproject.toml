@@ -1,0 +1,5 @@
+[project]
+name = "shinx-dragon"
+version = "0.0.99"
+requiers-python = ">=3.14"
+dependencies =[]

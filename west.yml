@@ -1,1 +1,10 @@
 manifest:
+  version: 1.5.0
+
+
+  remotes:
+    - name: elobit_github
+      url-base: https://github.com/Elobit-public
+  
+  defaults:
+    remote: elobit_github
